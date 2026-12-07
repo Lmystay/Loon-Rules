@@ -1,7 +1,7 @@
 # 我的自定义规则 用于emby服
 DOMAIN-SUFFIX,trakt.tv
 DOMAIN,emby.sadchicktv.com
-DOMAIN,fw1csvwe.mobaiemby.site
+DOMAIN-SUFFIX,mobaiemby.site
 DOMAIN,stream-1.sadchicktv.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sharepoint.com
